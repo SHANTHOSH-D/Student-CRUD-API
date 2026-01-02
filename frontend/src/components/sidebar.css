@@ -1,0 +1,4 @@
+.sidebar { font-family: 'Inter', Arial, sans-serif; }
+.sidebar a { display: inline-block; padding: 8px 10px; border-radius: 6px; }
+.sidebar a.active { background: rgba(37,99,235,0.12); color: var(--primary); }
+.sidebar .sidebar-title { color: var(--primary); font-weight: 700; }
